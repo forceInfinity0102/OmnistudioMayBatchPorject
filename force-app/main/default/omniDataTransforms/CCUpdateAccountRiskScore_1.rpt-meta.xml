@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OmniDataTransform xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <assignmentRulesUsed>false</assignmentRulesUsed>
+    <deletedOnSuccess>false</deletedOnSuccess>
+    <errorIgnored>false</errorIgnored>
+    <fieldLevelSecurityEnabled>true</fieldLevelSecurityEnabled>
+    <inputType>JSON</inputType>
+    <isManagedUsingStdDesigner>true</isManagedUsingStdDesigner>
+    <name>CCUpdateAccountRiskScore</name>
+    <nullInputsIncludedInOutput>false</nullInputsIncludedInOutput>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <formulaConverted>| TODAY</formulaConverted>
+        <formulaExpression>TODAY()</formulaExpression>
+        <formulaResultPath>AssessmentDate</formulaResultPath>
+        <formulaSequence>1.0</formulaSequence>
+        <globalKey>7d535dc7-1e9f-4893-a2ff-60353fb113f2</globalKey>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020Xin</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020Xin</omniDataTransformationId>
+        <outputCreationSequence>0.0</outputCreationSequence>
+        <outputFieldName>Formula</outputFieldName>
+        <outputObjectName>Formula</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <globalKey>f7472d8d-3b45-4a32-a5fe-d19e0322baa0</globalKey>
+        <inputFieldName>AssessmentDate</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020XkP</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020XkP</omniDataTransformationId>
+        <outputCreationSequence>2.0</outputCreationSequence>
+        <outputFieldName>Assessment_Date__c</outputFieldName>
+        <outputObjectName>Risk_Assessment__c</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <transformValuesMappings>{ }</transformValuesMappings>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <globalKey>b7b95c41-8c66-4d3d-90c3-b875ad398ed9</globalKey>
+        <inputFieldName>FinalAssesmnetData:MedicalConditionAssessmentStep1:CronicConditionName</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020XhB</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020XhB</omniDataTransformationId>
+        <outputCreationSequence>2.0</outputCreationSequence>
+        <outputFieldName>Chronic_condition__c</outputFieldName>
+        <outputObjectName>Risk_Assessment__c</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <transformValuesMappings>{ }</transformValuesMappings>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <globalKey>9ae447d5-dc04-457e-9575-ea82cb9419c5</globalKey>
+        <inputFieldName>RiskScore</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020Xaj</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020Xaj</omniDataTransformationId>
+        <outputCreationSequence>1.0</outputCreationSequence>
+        <outputFieldName>Risk_Score__c</outputFieldName>
+        <outputObjectName>Account</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <transformValuesMappings>{ }</transformValuesMappings>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>true</disabled>
+        <filterGroup>0.0</filterGroup>
+        <filterOperator>=</filterOperator>
+        <globalKey>615dd30d-74a6-43af-ac46-6c6143705bdd</globalKey>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <migrationValue>FAKEMAPPING</migrationValue>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020XcL</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020XcL</omniDataTransformationId>
+        <outputCreationSequence>2.0</outputCreationSequence>
+        <outputFieldName>Id</outputFieldName>
+        <outputObjectName>Risk_Assessment__c</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>true</disabled>
+        <filterGroup>0.0</filterGroup>
+        <filterOperator>=</filterOperator>
+        <globalKey>f973540a-10ac-4e7e-baf9-d79e1e5c59f0</globalKey>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <migrationValue>FAKEMAPPING</migrationValue>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020XXV</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020XXV</omniDataTransformationId>
+        <outputCreationSequence>1.0</outputCreationSequence>
+        <outputFieldName>Id</outputFieldName>
+        <outputObjectName>Account</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <globalKey>02c8eef3-a634-4e35-b494-b872d8b8419f</globalKey>
+        <inputFieldName>AccountId</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020XZ7</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020XZ7</omniDataTransformationId>
+        <outputCreationSequence>1.0</outputCreationSequence>
+        <outputFieldName>Id</outputFieldName>
+        <outputObjectName>Account</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <transformValuesMappings>{ }</transformValuesMappings>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <filterOperator>=</filterOperator>
+        <globalKey>a908d6cb-53c6-4821-ae47-3f57a992b25e</globalKey>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedFieldName>Id</linkedFieldName>
+        <linkedObjectSequence>1.0</linkedObjectSequence>
+        <migrationValue>FAKEMAPPING</migrationValue>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020Xdx</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020Xdx</omniDataTransformationId>
+        <outputCreationSequence>2.0</outputCreationSequence>
+        <outputFieldName>Account__c</outputFieldName>
+        <outputObjectName>Risk_Assessment__c</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <omniDataTransformItem>
+        <disabled>false</disabled>
+        <filterGroup>0.0</filterGroup>
+        <globalKey>6b6893f9-92d7-4e2d-b2af-a57dcb59ba91</globalKey>
+        <inputFieldName>FinalAssesmnetData:MedicalConditionAssessmentStep1:isCromicCondition</inputFieldName>
+        <inputObjectQuerySequence>0.0</inputObjectQuerySequence>
+        <linkedObjectSequence>0.0</linkedObjectSequence>
+        <name>CCUpdateAccountRiskScore</name>
+        <omniDataTransformation>0kdf60000020XfZ</omniDataTransformation>
+        <omniDataTransformationId>0kdf60000020XfZ</omniDataTransformationId>
+        <outputCreationSequence>2.0</outputCreationSequence>
+        <outputFieldName>Does_patient_have_any_chronic_condition__c</outputFieldName>
+        <outputObjectName>Risk_Assessment__c</outputObjectName>
+        <requiredForUpsert>false</requiredForUpsert>
+        <transformValuesMappings>{ }</transformValuesMappings>
+        <upsertKey>false</upsertKey>
+    </omniDataTransformItem>
+    <outputType>SObject</outputType>
+    <previewJsonData>{
+  &quot;FinalAssesmnetData&quot; : {
+    &quot;ClinicalRiskAssessmentStep1&quot; : {
+      &quot;paitentname-Block&quot; : {
+        &quot;Id&quot; : &quot;001f600000VNp3JAAT&quot;,
+        &quot;paitentname&quot; : &quot;Charles Green&quot;,
+        &quot;Name&quot; : &quot;Charles Green&quot;,
+        &quot;Age&quot; : &quot;89 Years&quot;,
+        &quot;Gender&quot; : &quot;Male&quot;
+      }
+    },
+    &quot;MedicalConditionAssessmentStep1&quot; : {
+      &quot;CronicConditionName&quot; : &quot;Kidney Disease&quot;,
+      &quot;isCromicCondition&quot; : &quot;Yes&quot;,
+      &quot;isStable&quot; : &quot;Yes&quot;,
+      &quot;hospitalizationnumber&quot; : &quot;3+&quot;
+    },
+    &quot;HomeAndSocialAssessment&quot; : {
+      &quot;isleaveAlone&quot; : &quot;Yes&quot;,
+      &quot;isFamilySupport&quot; : &quot;No&quot;,
+      &quot;isTransportationSupport&quot; : &quot;Yes&quot;,
+      &quot;CanMananghegeDailyActivities&quot; : &quot;Independent&quot;
+    },
+    &quot;MedicationAndFollowUpAssessment&quot; : {
+      &quot;NumberOfMedication&quot; : 5,
+      &quot;DoesPaitentKnowMedicalSchdule&quot; : &quot;Yes&quot;,
+      &quot;iSFollowUpAppointmentSchduled&quot; : &quot;Yes&quot;,
+      &quot;HomeHealthCareNeeded&quot; : &quot;Yes&quot;,
+      &quot;Medicationadherencerisk&quot; : &quot;Low&quot;
+    }
+  },
+  &quot;omniScriptId&quot; : &quot;0jNf6000000XoajEAC&quot;,
+  &quot;elementName&quot; : &quot;IntegrationProcedureAction1&quot;
+}</previewJsonData>
+    <processSuperBulk>false</processSuperBulk>
+    <responseCacheTtlMinutes>0.0</responseCacheTtlMinutes>
+    <rollbackOnError>false</rollbackOnError>
+    <sourceObjectDefault>false</sourceObjectDefault>
+    <synchronousProcessThreshold>0.0</synchronousProcessThreshold>
+    <type>Load</type>
+    <uniqueName>CCUpdateAccountRiskScore_1</uniqueName>
+    <versionNumber>1.0</versionNumber>
+    <xmlDeclarationRemoved>false</xmlDeclarationRemoved>
+</OmniDataTransform>
